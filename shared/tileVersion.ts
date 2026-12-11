@@ -1,1 +1,1 @@
-export const FALLBACK_TILE_VERSION = "2026-11-18_a";
+export const FALLBACK_TILE_VERSION = "2026-11-25_a";
