@@ -16776,6 +16776,19 @@
             "qty": 1
           }
         ]
+      },
+      {
+        "location": "Harmony Island - level 2 of crashed ship",
+        "members": "Yes",
+        "map_id": 0,
+        "plane": 2,
+        "coords": [
+          {
+            "x": 3793,
+            "y": 2872,
+            "qty": 1
+          }
+        ]
       }
     ]
   },
@@ -25020,7 +25033,7 @@
         ]
       },
       {
-        "location": "Aldarin -level 2",
+        "location": "Aldarin - level 2",
         "members": "Yes",
         "map_id": 0,
         "plane": 0,
