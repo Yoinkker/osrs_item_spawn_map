@@ -1738,7 +1738,7 @@
           ]
         }
       ],
-      "revid": 15339839
+      "revid": 15431310
     },
     "Beer": {
       "item": "Beer",
@@ -1941,9 +1941,37 @@
               "qty": 1
             }
           ]
+        },
+        {
+          "location": "Varrock - 2026 Christmas event",
+          "members": "No",
+          "map_id": 0,
+          "plane": 0,
+          "coords": [
+            {
+              "x": 3188,
+              "y": 3405,
+              "qty": 1
+            },
+            {
+              "x": 3221,
+              "y": 3385,
+              "qty": 1
+            },
+            {
+              "x": 3261,
+              "y": 3400,
+              "qty": 1
+            },
+            {
+              "x": 3236,
+              "y": 3412,
+              "qty": 1
+            }
+          ]
         }
       ],
-      "revid": 15430775
+      "revid": 15436259
     },
     "Beer glass": {
       "item": "Beer glass",
@@ -2511,7 +2539,7 @@
           ]
         }
       ],
-      "revid": 15423562
+      "revid": 15431254
     },
     "Big fishing net": {
       "item": "Big fishing net",
@@ -5925,7 +5953,7 @@
           ]
         }
       ],
-      "revid": 15327876
+      "revid": 15431305
     },
     "Bones (Ape Atoll)": {
       "item": "Bones (Ape Atoll)",
@@ -5982,7 +6010,7 @@
           ]
         }
       ],
-      "revid": 15322113
+      "revid": 15431787
     },
     "Boots of lightness": {
       "item": "Boots of lightness",
@@ -7772,7 +7800,7 @@
           ]
         }
       ],
-      "revid": 15402958
+      "revid": 15433073
     },
     "Bronze chainbody": {
       "item": "Bronze chainbody",
@@ -9385,7 +9413,7 @@
           ]
         }
       ],
-      "revid": 15339836
+      "revid": 15431307
     },
     "Burnt bread": {
       "item": "Burnt bread",
@@ -10066,7 +10094,7 @@
     },
     "Charcoal": {
       "item": "Charcoal",
-      "quest": "Yes",
+      "quest": "No",
       "image_file": "Charcoal.png",
       "image_url": "/icons/Charcoal.png",
       "spawns": [
@@ -10084,7 +10112,7 @@
           ]
         }
       ],
-      "revid": 15355611
+      "revid": 15435315
     },
     "Cheese": {
       "item": "Cheese",
@@ -11978,7 +12006,7 @@
           ]
         }
       ],
-      "revid": 15431132
+      "revid": 15433821
     },
     "Coins (Shilo Village)": {
       "item": "Coins (Shilo Village)",
@@ -13674,6 +13702,43 @@
         }
       ],
       "revid": 15282353
+    },
+    "Festive chocchip crunchies": {
+      "item": "Festive chocchip crunchies",
+      "quest": "No",
+      "image_file": "Festive chocchip crunchies.png",
+      "image_url": "/icons/Festive_chocchip_crunchies.png",
+      "spawns": [
+        {
+          "location": "Varrock",
+          "members": "No",
+          "map_id": 0,
+          "plane": 0,
+          "coords": [
+            {
+              "x": 3189,
+              "y": 3405,
+              "qty": 1
+            },
+            {
+              "x": 3222,
+              "y": 3385,
+              "qty": 1
+            },
+            {
+              "x": 3262,
+              "y": 3400,
+              "qty": 1
+            },
+            {
+              "x": 3236,
+              "y": 3413,
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "revid": 15436410
     },
     "Fingernails": {
       "item": "Fingernails",
@@ -18551,7 +18616,7 @@
           ]
         }
       ],
-      "revid": 15396816
+      "revid": 15433836
     },
     "Longbow": {
       "item": "Longbow",
@@ -20274,7 +20339,7 @@
           ]
         }
       ],
-      "revid": 15251261
+      "revid": 15437244
     },
     "Poison (item)": {
       "item": "Poison (item)",
@@ -22180,7 +22245,7 @@
           ]
         }
       ],
-      "revid": 15408282
+      "revid": 15433837
     },
     "Sea shell": {
       "item": "Sea shell",
@@ -26138,7 +26203,7 @@
           ]
         }
       ],
-      "revid": 15321490
+      "revid": 15437242
     },
     "Teasing stick": {
       "item": "Teasing stick",
@@ -27350,7 +27415,7 @@
           ]
         }
       ],
-      "revid": 15339833
+      "revid": 15431306
     },
     "Wooden shield": {
       "item": "Wooden shield",
