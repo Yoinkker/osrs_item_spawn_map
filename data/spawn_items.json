@@ -1920,6 +1920,34 @@
             "qty": 1
           }
         ]
+      },
+      {
+        "location": "Varrock - 2026 Christmas event",
+        "members": "No",
+        "map_id": 0,
+        "plane": 0,
+        "coords": [
+          {
+            "x": 3188,
+            "y": 3405,
+            "qty": 1
+          },
+          {
+            "x": 3221,
+            "y": 3385,
+            "qty": 1
+          },
+          {
+            "x": 3261,
+            "y": 3400,
+            "qty": 1
+          },
+          {
+            "x": 3236,
+            "y": 3412,
+            "qty": 1
+          }
+        ]
       }
     ]
   },
@@ -9974,7 +10002,7 @@
   },
   {
     "item": "Charcoal",
-    "quest": "Yes",
+    "quest": "No",
     "image_file": "Charcoal.png",
     "image_url": "/icons/Charcoal.png",
     "spawns": [
@@ -13524,6 +13552,42 @@
           {
             "x": 2004,
             "y": 4983,
+            "qty": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "Festive chocchip crunchies",
+    "quest": "No",
+    "image_file": "Festive chocchip crunchies.png",
+    "image_url": "/icons/Festive_chocchip_crunchies.png",
+    "spawns": [
+      {
+        "location": "Varrock",
+        "members": "No",
+        "map_id": 0,
+        "plane": 0,
+        "coords": [
+          {
+            "x": 3189,
+            "y": 3405,
+            "qty": 1
+          },
+          {
+            "x": 3222,
+            "y": 3385,
+            "qty": 1
+          },
+          {
+            "x": 3262,
+            "y": 3400,
+            "qty": 1
+          },
+          {
+            "x": 3236,
+            "y": 3413,
             "qty": 1
           }
         ]
